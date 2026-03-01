@@ -1,0 +1,45 @@
+THREADS:
+Multi-threading with Synchronization:
+import java.util.Scanner;
+class BankAccount {
+    int balance;
+    BankAccount(int balance) {
+        this.balance = balance;
+    }
+    synchronized void withdraw(int amount) {
+        if (balance >= amount) {
+            balance = balance - amount;
+            System.out.println("Withdrawal of " + amount + " successful. Remaining balance: " + balance);
+        } else {
+            System.out.println("Insufficient balance for withdrawal of " + amount);
+        }
+    }
+}
+class User extends Thread {
+    BankAccount account;
+    int amount;
+    User(BankAccount account, int amount) {
+        this.account = account;
+        this.amount = amount;
+    }
+    public void run() {
+        account.withdraw(amount);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int initialBalance = sc.nextInt();
+        BankAccount account = new BankAccount(initialBalance);
+        int w1 = sc.nextInt();
+        int w2 = sc.nextInt();
+        int w3 = sc.nextInt();
+        User t1 = new User(account, w1);
+        User t2 = new User(account, w2);
+        User t3 = new User(account, w3);
+        t1.start();
+        t2.start();
+        t3.start();
+    }
+}

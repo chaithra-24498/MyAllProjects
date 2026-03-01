@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.register-box {
+  width: 380px;
+  margin: 70px auto;
+  background: linear-gradient(135deg, #ffffff, #fff0f6);
+  padding: 35px 30px;
+  border-radius: 22px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.register-box h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #b0004f;
+  margin-bottom: 8px;
+}
+
+.register-box p {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.register-box label {
+  display: block;
+  font-size: 0.95rem;
+  color: #444;
+  margin: 12px 0 6px;
+}
+
+.register-box input,
+.register-box select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-box input:focus,
+.register-box select:focus {
+  outline: none;
+  border-color: #ff69b4;
+  box-shadow: 0 0 0 2px rgba(255, 105, 180, 0.25);
+}
+
+.register-box select {
+  background-color: #fff;
+}
+
+.register-box .terms {
+  margin: 15px 0;
+  font-size: 0.9rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.register-box button {
+  margin-top: 18px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 28px;
+  border: none;
+  background: linear-gradient(45deg, #ff69b4, #ff1493);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.register-box button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(255, 20, 147, 0.4);
+}
+
+@media (max-width: 480px) {
+  .register-box {
+    width: 92%;
+    padding: 28px 22px;
+  }
+
+  .register-box h1 {
+    font-size: 1.9rem;
+  }
+}

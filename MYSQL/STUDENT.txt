@@ -1,0 +1,19 @@
+STUDENT
+
+create table students (
+sid int,
+name varchar(50),
+class varchar(30),
+dob date
+);
+insert into students values(1,"Raju","10th class","09-04-2005");
+insert into students values(2,"suma","9th class","04-09-2006");
+insert into students values(3,"hema","8th class","08-10-2004");
+insert into students values(4,"leela","10th class","12-12-2005");
+insert into students values(3,"ravi","8th class","01-11-2004");
+insert into students values(3,"janu","8th class","02-14-2004");
+insert into students values(3,"keerthi","8th class","05-10-2004");
+insert into students values(3,"kavya","8th class","12-11-2004");
+insert into students values(3,"likitha","8th class","18-05-2004");
+insert into students values(3,"kishore","8th class","08-10-2004");
+select*from students;

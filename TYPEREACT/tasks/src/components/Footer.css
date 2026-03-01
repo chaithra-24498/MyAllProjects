@@ -1,0 +1,12 @@
+.footer {
+  background: #182848;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+.social span {
+  margin: 0 10px;
+  cursor: pointer;
+}

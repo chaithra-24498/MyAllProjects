@@ -1,0 +1,54 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 25px; background: #1f2933; color: white; }
+.navbar a, .navbar button { margin-left: 12px; color: white; background: none; border: none; cursor: pointer; text-decoration: none; }
+
+.form { max-width: 420px; margin: 60px auto; background: white; padding: 30px; border-radius: 10px; display: flex; flex-direction: column; gap: 14px; }
+.form input, .form textarea, .form select, .form button { padding: 12px; border-radius: 6px; border: 1px solid #d1d5db; }
+.form button { background: #2563eb; color: white; border: none; cursor: pointer; font-weight: 600; }
+.error { color: #dc2626; text-align: center; }
+
+.dashboard { padding: 40px; text-align: center; }
+.ticket-grid { padding: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+
+.ticket-card { background: white; padding: 20px; border-radius: 12px; display: flex; justify-content: space-between; align-items: flex-start; box-shadow: 0 12px 24px rgba(0,0,0,0.06); transition: transform .2s; }
+.ticket-card:hover { transform: translateY(-4px); }
+.ticket-card.small { flex-direction: column; gap: 10px; }
+
+.meta { display: flex; gap: 10px; margin-top: 10px; }
+.priority.high { color: #dc2626; }
+.priority.medium { color: #d97706; }
+.priority.low { color: #16a34a; }
+
+.status { padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+.status.open { background: #fee2e2; color: #991b1b; }
+.status.in-progress { background: #fef3c7; color: #92400e; }
+.status.closed { background: #dcfce7; color: #166534; }
+
+.admin-layout { display: flex; }
+.sidebar { width: 220px; background: #111827; padding: 20px; min-height: 100vh; }
+.sidebar button { width: 100%; padding: 12px; margin-bottom: 12px; background: #1e293b; color: white; border: none; border-radius: 6px; cursor: pointer; }
+.admin-content { flex: 1; padding: 30px; }
+.search { width: 300px; padding: 10px; margin-bottom: 20px; }
+
+
+.sidebar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.sidebar button {
+  padding: 8px 16px;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sidebar button:hover {
+  background-color: #495057;
+}

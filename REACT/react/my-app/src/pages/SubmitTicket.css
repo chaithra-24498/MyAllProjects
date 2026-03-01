@@ -1,0 +1,14 @@
+.home {
+  background: linear-gradient(to right, #00bcd4, #2196f3);
+  color: white;
+  padding: 100px 20px;
+}
+
+.home h1 {
+  font-size: 40px;
+}
+
+.home p {
+  font-size: 18px;
+  margin-top: 10px;
+}

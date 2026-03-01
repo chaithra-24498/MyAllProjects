@@ -1,0 +1,144 @@
+OOPS CONCEPTS :
+PROBLEM 1 : Class and Objects
+import java.util.*;
+class Car {
+    String brand;
+    String model;
+    int year;
+    Car(String brand, String model, int year) {
+        this.brand = brand;
+        this.model = model;
+        this.year = year;
+    }
+    void display() {
+        System.out.println("Brand: " + brand);
+        System.out.println("Model: " + model);
+        System.out.println("Year: " + year);
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String brand = sc.next();
+        String model = sc.next();
+        int year = sc.nextInt();
+        Car c = new Car(brand, model, year);
+        c.display();
+    }
+}
+
+PROBLEM 2 : ENCAPSULATION
+import java.util.*;
+class BankAccount {
+    private String accountNumber;
+    private int balance;
+    BankAccount(String accountNumber, int balance) {
+        this.accountNumber = accountNumber;
+        setBalance(balance);
+    }
+    public void setBalance(int balance) {
+        if (balance >= 0)
+            this.balance = balance;
+        else
+            this.balance = 0;
+    }
+    public String getAccountNumber() {
+        return accountNumber;
+    }
+    public int getBalance() {
+        return balance;
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String accNo = sc.next();
+        int bal = sc.nextInt();
+        BankAccount acc = new BankAccount(accNo, bal);
+        System.out.println("Account Number: " + acc.getAccountNumber());
+System.out.println("Balance: " + acc.getBalance());
+    }
+}
+
+Problem 3: Inheritance
+class Animal {
+    void make_sound() {
+        System.out.println("Some sound");
+    }
+}
+class Dog extends Animal {
+    void make_sound() {
+        System.out.println("Bark");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Dog d = new Dog();
+        d.make_sound();
+    }
+}
+Problem 4: Polymorphism
+import java.util.*;
+class Shape {
+    void area() {
+    }
+}
+class Circle extends Shape {
+    int radius;
+
+    Circle(int radius) {
+        this.radius = radius;
+    }
+    void area() {
+        double result = 3.14 * radius * radius;
+        System.out.println("Area of Circle: " + result);
+    }
+}
+class Rectangle extends Shape {
+    int length, width;
+    Rectangle(int length, int width) {
+        this.length = length;
+        this.width = width;
+    }
+    void area() {
+        int result = length * width;
+        System.out.println("Area of Rectangle: " + result);
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String shape1 = sc.next();
+        int r = sc.nextInt();
+        String shape2 = sc.next();
+        int l = sc.nextInt();
+        int w = sc.nextInt();
+
+        Circle c = new Circle(r);
+        Rectangle rect = new Rectangle(l, w);
+        c.area();
+        rect.area();
+    }
+}
+Problem 5: Abstraction
+abstract class Vehicle {
+    abstract void start();
+}
+class Car extends Vehicle {
+    void start() {
+        System.out.println("Car is starting...");
+    }
+}
+class Bike extends Vehicle {
+    void start() {
+        System.out.println("Bike is starting...");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Car c = new Car();
+        Bike b = new Bike();
+        c.start();
+        b.start();
+    }
+}

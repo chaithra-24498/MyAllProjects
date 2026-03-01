@@ -1,0 +1,17 @@
+.page {
+  padding: 20px;
+  text-align: center;
+}
+
+img {
+  width: 300px;
+  margin: 15px 0;
+}
+
+form input,
+form textarea {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 250px;
+}

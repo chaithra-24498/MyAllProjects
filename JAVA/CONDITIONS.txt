@@ -1,0 +1,181 @@
+CONDITIONS:-
+T-SUM or DIFFERENCE:
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args)
+	{
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int b=sc.nextInt();
+	    if(a>b)
+	    {
+	        System.out.println(a-b);
+	    }
+	    else
+	    {
+	        System.out.println(a+b);
+	    }
+	}
+}
+DIVIDE THE APPLES:
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int b=sc.nextInt();
+	    int c=b%a;
+	    System.out.println(c);
+	}
+}
+FEVER:
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int t=sc.nextInt();
+	    for(int i=1;i<=t;i++){
+	        int x=sc.nextInt();
+	        if(x>98){
+	            System.out.println("YES");
+	            
+	        }
+	        else{
+	            System.out.println("NO");
+	        }
+	        
+	    }
+	    
+	}
+}
+LUNCHTIME:
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int t=sc.nextInt();
+	    for(int i=1;i<=t;i++){
+	        int x=sc.nextInt();
+	        if(x>=1 && x<=4){
+	            System.out.println("Yes");
+	        }
+	        else{
+	            System.out.println("NO");
+	        }      
+	    }
+	}
+}
+BATERY LOW:
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int t=sc.nextInt();
+	    for(int i=1;i<=t;i++){
+	        int x=sc.nextInt();
+	        if(x<16){
+	            System.out.println("YES");         
+	        }
+	        else{
+	            System.out.println("NO");
+	        }
+	            }
+	}
+}
+DECOMPOSITION OF THREE DIGIT NUMBER:
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args)
+	{
+	    Scanner sc=new Scanner(System.in);
+	    int b=sc.nextInt();
+            b=Math.abs(b);
+	    int e1=b/100;
+	    System.out.println(e1);
+	    int e2=(b/10)%10;
+	    System.out.println(e2);
+	    int e3=b%10;
+	    System.out.println(e3);   
+	}
+}
+
+THE FIRST DIGIT OF THE NUMBER:
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args)
+	{
+	    Scanner sc=new Scanner(System.in);
+	    long t=sc.nextLong();
+	    t=Math.abs(t);
+	    while(t>=10){
+	           t=t/10;
+	    } 
+	    System.out.println(t);    
+	}
+}
+
+HELPING CHEF:
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int t=sc.nextInt();
+	    for(int i=1;i<=t;i++){
+	        int N=sc.nextInt();
+	        if(N<10){
+	            System.out.println("Thanks for helping Chef!");
+	        }
+	        else{
+	            System.out.println("-1");
+	        }
+	    }
+	}
+}
+
+
+
+RANGE:
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int b=sc.nextInt();
+	    int c=sc.nextInt();
+	        if(a<b && a<c && b<c){
+	            System.out.println("Yes");
+	        }
+	        else{
+	            System.out.println("No");
+	        }
+	}
+}
+
+NEXT EVEN INTEGER:
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    if(n%2==0)
+	    {
+	        System.out.println(n+2);
+	    }
+	    else{
+	        System.out.println(n+1);
+	    }
+	}
+}

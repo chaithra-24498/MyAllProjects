@@ -1,0 +1,250 @@
+ARRAYS:-
+PRINT ARRAY ELEMENTS:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        for (int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+
+SECOND LARGEST ELEMENT:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        int largest = Integer.MIN_VALUE;
+        int second = Integer.MIN_VALUE;
+        for (int i = 0; i < n; i++) {
+            if (arr[i] > largest) {
+                second = largest;
+                largest = arr[i];
+            } else if (arr[i] > second && arr[i] != largest) {
+                second = arr[i];
+            }
+        }
+        System.out.println(second);
+    }
+}
+
+MULTIPLY THE ARRAY:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt(); 
+        while (t-- > 0) {
+            int Ll = sc.nextInt();
+            int Rr = sc.nextInt();
+            int count = 0;
+            for (int i = Ll; i <= Rr; i++) {
+                int lastDigit = i % 10;
+                if (lastDigit == 2 || lastDigit == 3 || lastDigit == 9) {
+                    count++;
+                }
+            }
+            System.out.println(count);
+        }
+    }
+}
+
+FINDING DUPLICATE ELEMENTS:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        for (int i = 0; i < n; i++) {
+            for (int j = i + 1; j < n; j++) {
+                if (arr[i] == arr[j]) {
+                    System.out.println(arr[i]);
+                    break;
+                }
+            }
+        }
+    }
+}
+
+COUNTING PRETTY NUMBERS:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt(); 
+        while (t-- > 0) {
+            int Ll = sc.nextInt();
+            int Rr = sc.nextInt();
+            int count = 0;
+            for (int i = Ll; i <= Rr; i++) {
+                int lastDigit = i % 10;
+                if (lastDigit == 2 || lastDigit == 3 || lastDigit == 9) {
+                    count++;
+                }
+            }
+            System.out.println(count);
+        }
+    }
+}
+
+MERGING TO SORTD ELEMENTS:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n1 = sc.nextInt();
+        int[] a = new int[n1];
+        for (int i = 0; i < n1; i++) {
+            a[i] = sc.nextInt();
+        }
+        int n2 = sc.nextInt();
+        int[] b = new int[n2];
+        for (int i = 0; i < n2; i++) {
+            b[i] = sc.nextInt();
+        }
+        int[] result = new int[n1 + n2];
+        int i = 0, j = 0, k = 0;
+        while (i < n1 && j < n2) {
+            if (a[i] < b[j]) {
+                result[k] = a[i];
+                i++;
+            } else {
+                result[k] = b[j];
+                j++;
+            }
+            k++;
+        }
+        while (i < n1) {
+            result[k] = a[i];
+            i++;
+            k++;
+        }
+        while (j < n2) {
+            result[k] = b[j];
+            j++;
+            k++;
+        }
+        for (int x = 0; x < result.length; x++) {
+            System.out.print(result[x] + " ");
+        }
+    }
+}
+
+ROTATE ARRAY TO RIGHT:
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        int last = arr[n - 1];
+        for (int i = n - 1; i > 0; i--) {
+            arr[i] = arr[i - 1];
+        }
+        arr[0] = last;
+        for (int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+    }
+}
+
+CHEF TEAM:
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();
+        while(t-- > 0) {
+            int n = sc.nextInt();   
+            if(n % 2 == 0 && n % 4 != 0)
+                System.out.println(1);
+            else
+                System.out.println(0);
+        }
+    }
+}
+
+SOLVE THE CASE:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();   
+        while (t-- > 0) {
+            int n = sc.nextInt();
+            int[] arr = new int[n];      
+            for (int i = 0; i < n; i++) {
+                arr[i] = sc.nextInt();
+            }    
+            if (n > 0) {
+                System.out.print(arr[0] + " ");            
+                for (int i = 1; i < n; i++) {
+                    if (arr[i] != arr[i - 1]) {
+                        System.out.print(arr[i] + " ");
+                    }
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+
+BIRTHDAY OF ANABELLE:
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();
+        while (t-- > 0) {
+            int n = sc.nextInt();
+            int[] arr = new int[n];
+            for (int i = 0; i < n; i++) {
+                arr[i] = sc.nextInt();
+            }
+            Arrays.sort(arr);
+            int left = 0;
+            int right = n - 1;
+            boolean found = false;
+            while (left < right) {
+                int sum = arr[left] + arr[right];
+                if (sum == 2000) {
+                    found = true;
+                    break;
+                }
+                else if (sum < 2000) {
+                    left++;
+                }
+                else {
+                    right--;
+                }
+            }
+
+            if (found)
+                System.out.println("Accepted");
+            else
+                System.out.println("Rejected");
+        }
+    }
+}
+

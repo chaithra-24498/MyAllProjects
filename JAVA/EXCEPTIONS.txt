@@ -1,0 +1,80 @@
+EXCEPTIONS:
+Arithmetic Exception:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        try {
+            System.out.print("Enter numerator: ");
+            int a = sc.nextInt();
+            System.out.print("Enter denominator: ");
+            int b = sc.nextInt();
+            int result = a / b;
+            System.out.println("Result: " + result);
+        } catch (ArithmeticException e) {
+            System.out.println("Error: Division by zero is not allowed.");
+        }
+        System.out.println("Program continues...");
+    }
+}
+NullPointer Exception:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        try {
+            String str = null;
+            System.out.println("Length: " + str.length());
+        } catch (NullPointerException e) {
+            System.out.println("Error: Cannot access method on a null object.");
+        }
+
+        System.out.println("Program continues...");
+    }
+}
+
+ArrayIndexOutOfBounds Exception:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[] arr = {10, 20, 30};
+        try {
+            System.out.print("Enter index: ");
+            int index = sc.nextInt();
+            System.out.println("Value: " + arr[index]);
+        } catch (ArrayIndexOutOfBoundsException e) {
+            System.out.println("Error: Invalid array index.");
+        }
+        System.out.println("Program continues...");
+    }
+}
+NumberFormat Exception:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        try {
+            System.out.print("Enter a number: ");
+            String input = sc.nextLine();
+
+            int num = Integer.parseInt(input);
+            System.out.println("Converted number: " + num);
+        } catch (NumberFormatException e) {
+            System.out.println("Error: Invalid number format.");
+        }
+        System.out.println("Program continues...");
+    }
+}
+ClassCast Exception:
+public class Main {
+    public static void main(String[] args) {
+        try {
+            Object obj = "Hello";
+            Integer num = (Integer) obj;
+        } catch (ClassCastException e) {
+            System.out.println("Error: Invalid type casting.");
+        }
+
+        System.out.println("Program continues...");
+    }
+}

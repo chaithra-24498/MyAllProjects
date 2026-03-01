@@ -1,0 +1,67 @@
+EMPLOYEE
+
+CREATE DATABASE IF NOT EXISTS mydb;
+USE mydb;
+CREATE TABLE IF NOT EXISTS employee (
+    eid INT,
+    fname VARCHAR(50),
+    lname VARCHAR(50),
+    age INT,
+    salary INT NULL,
+    dept VARCHAR(20),
+    doj DATE
+);
+INSERT INTO employee (eid, fname, lname, age, salary, dept, doj) VALUES
+(1, 'rajeev', 'sukla', 23, 12000, '.net', '2011-10-23'),
+(2, 'sowmya', 'kumari', 23, 19000, 'db', '2010-11-13'),
+(3, 'kishore', 'kumar', 27, 36000, 'android', '2011-10-16'),
+(4, 'abimanyu', 'biswal', 22, NULL, 'android', '2010-02-20'),
+(5, 'soni', 'kumar', 24, 21800, '.net', '2009-06-21'),
+(6, 'anu', '_singh', 22, 12000, 'db', '2010-10-23'),
+(7, '_dinesh', 'moh%anty', 23, 15000, '.net', '2009-08-26'),
+(8, 'nishala', '_kumari', 22, 18000, 'db', '2008-07-19'),
+(1, 'rajeev', 'sukla', 23, 12000, '.net', '2011-10-23');
+SELECT * FROM employee;
+SELECT DISTINCT dept FROM employee;
+SELECT fname, lname, salary
+FROM employee
+WHERE salary > 15000;
+SELECT * FROM employee
+WHERE salary IS NULL;
+SELECT * FROM employee
+WHERE age BETWEEN 22 AND 24;
+SELECT * FROM employee
+WHERE dept IN ('db', '.net');
+SELECT * FROM employee
+WHERE fname LIKE 's%';
+SELECT * FROM employee
+LIMIT 3;
+SELECT * FROM employee
+LIMIT 2,3;
+SELECT fname, salary
+FROM employee
+ORDER BY salary DESC
+LIMIT 2;
+SELECT COUNT(*) AS total_employees FROM employee;
+SELECT MAX(salary) AS highest_salary FROM employee;
+SELECT MIN(salary) AS lowest_salary FROM employee;
+SELECT AVG(salary) AS average_salary FROM employee;
+SELECT SUM(salary) AS total_salary FROM employee;
+SELECT dept, COUNT(*) AS total_employees
+FROM employee
+GROUP BY dept;
+SELECT dept, COUNT(*) AS total_employees
+FROM employee
+GROUP BY dept
+HAVING COUNT(*) > 2;
+INSERT INTO employee
+VALUES (9, 'ravi', 'kiran', 25, 20000, 'db', '2012-05-14');
+UPDATE employee
+SET salary = 25000
+WHERE eid = 4;
+UPDATE employee
+SET dept = 'testing'
+WHERE dept = 'android';
+DELETE FROM employee
+WHERE eid = 9;
+DESCRIBE employee;

@@ -1,0 +1,69 @@
+CREATE TABLE department (
+    dept_id INT PRIMARY KEY,
+    dept_name VARCHAR(50)
+);
+
+CREATE TABLE employee (
+    emp_id INT PRIMARY KEY,
+    emp_name VARCHAR(50),
+    salary INT,
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES department(dept_id)
+);
+
+INSERT INTO department VALUES
+(1, 'HR'),
+(2, 'IT'),
+(3, 'Finance');
+
+INSERT INTO employee VALUES
+(101, 'Ravi', 30000, 1),
+(102, 'Suma', 40000, 2),
+(103, 'Kiran', 35000, 2),
+(104, 'Anil', 28000, 3),
+(105, 'Priya', 45000, NULL);
+
+INNER JOIN:
+
+SELECT e.emp_name, e.salary, d.dept_name
+FROM employee e
+INNER JOIN department d
+ON e.dept_id = d.dept_id;
+
+LEFT JOIN:
+
+SELECT e.emp_name, d.dept_name
+FROM employee e
+LEFT JOIN department d
+ON e.dept_id = d.dept_id;
+
+RIGHT JOIN:
+
+SELECT e.emp_name, d.dept_name
+FROM employee e
+RIGHT JOIN department d
+ON e.dept_id = d.dept_id;
+
+SELF JOIN:
+
+CREATE TABLE emp_mgr (
+    emp_id INT,
+    emp_name VARCHAR(50),
+    manager_id INT
+);
+
+INSERT INTO emp_mgr VALUES
+(1, 'Ravi', NULL),
+(2, 'Suma', 1),
+(3, 'Kiran', 1);
+
+SELECT e.emp_name AS Employee, m.emp_name AS Manager
+FROM emp_mgr e
+LEFT JOIN emp_mgr m
+ON e.manager_id = m.emp_id;
+
+CROSS JOIN:
+
+SELECT e.emp_name, d.dept_name
+FROM employee e
+CROSS JOIN department d;

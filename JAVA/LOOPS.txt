@@ -1,0 +1,222 @@
+LOOPS:-
+
+WATER CONSUMPTION:
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int t=sc.nextInt();
+	    for(int i=1;i<=t;i++){
+	        int a=sc.nextInt();
+	        if(a>=2000){
+	            System.out.println("YES");
+	        }
+	        else{
+	            System.out.println("NO");
+	        }
+	    }
+	}
+}
+
+NON – NEGATIVE PRODUCT:
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();   
+        while (t-- > 0) {
+            int n = sc.nextInt();   
+            int a = 0;       
+            boolean b = false; 
+            for (int i = 0; i < n; i++) {
+                int x = sc.nextInt();
+                if (x == 0) {
+                    b = true;
+                } else if (x < 0) {
+                    a++;
+                }
+            }
+            if (b) {
+                System.out.println(0);
+            } else if (a % 2 == 0) {
+                System.out.println(0);
+            } else {
+                System.out.println(1);
+            }
+        }
+    }
+}
+
+I CAN USE BOTH HANDS:
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int t=sc.nextInt();
+	    for(int i=1;i<=t;i++){
+	        long L=sc.nextLong();
+	        long R=sc.nextLong();
+	        long M=sc.nextLong();
+	        long pages=(M+L-1)/L;
+	        long code=M/R;
+	        System.out.println(pages+code);
+	    }
+	}
+}
+
+REARRANGING DIGITS TO GET A MULTIPLE OF 5:
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int t=sc.nextInt();
+	    for(int i=1;i<=t;i++){
+	        int a=sc.nextInt();
+	        String b=sc.next();
+	        if(b.contains("0") || b.contains("5")){
+	            System.out.println("Yes");
+	        }
+	        else{
+	            System.out.println("No");
+	        }
+	    }    
+	}
+}
+
+REVERSING BITS:
+import java.util.Scanner;
+
+public class Main
+{
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+
+        for(int i = 0; i < n; i++)
+        {
+            arr[i] = sc.nextInt();
+        }
+
+        for(int i = n - 1; i >= 0; i--)
+        {
+            System.out.print(arr[i]);
+            if(i != 0){
+                System.out.print(" ");
+            }
+        }
+
+        System.out.println();  
+    }
+}
+
+
+RECTANGLE PATTERN:
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= n; j++) {
+                if (j == n - i + 1) {
+                    System.out.print("*");
+                } else {
+                    System.out.print(n - j + 1);
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+
+RIGHT ANGLES TRIANGLE PATTERN:
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(j);
+            }
+            for (int j = i - 1; j >= 1; j--) {
+                System.out.print(j);
+            }
+            System.out.println();
+        }
+    }
+}
+FIBONACCI:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a = 0;
+        int b = 1;
+        int i = 1;
+        while (i <= n) {
+            System.out.print(a + " ");
+            int c = a + b;
+            a = b;
+            b = c;
+            i++;
+        }
+    }
+}
+
+Stop loop when number is found:
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        int target = sc.nextInt();
+        boolean found = false;
+
+        for (int i = 0; i < n; i++) {
+            if (arr[i] == target) {
+                found = true;
+                break;
+            }
+        }
+        if (found)
+            System.out.println("Number Found");
+        else
+            System.out.println("Number Not Found");
+    }
+}
+GCD of two numbers:
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        while (b != 0) {
+            int temp = b;
+            b = a % b;
+            a = temp;
+        }
+        System.out.println(a);
+    }
+}
